@@ -1,0 +1,17 @@
+OPENAI_API_KEY beállítása Netlifyban
+
+1. Nyisd meg a Netlify projektedet.
+2. Menj ide: Project configuration -> Environment variables.
+3. Kattints: Add a variable.
+4. Key mezőbe írd ezt: OPENAI_API_KEY
+5. Value mezőbe másold be az OpenAI kulcsodat, ami sk- kezdetű.
+6. Mentsd el.
+7. Adj hozzá még egy változót: OPENAI_MODEL
+8. Ennek az értéke legyen: gpt-4o-mini
+9. Menj a Deploys fülre.
+10. Kattints: Trigger deploy -> Deploy site.
+
+Fontos:
+- Az OPENAI_API_KEY titkos adat, ne tedd bele GitHubba.
+- Ha rossz kulcsot adsz meg, az AI chat hibát fog jelezni.
+- A változó mentése után új deploy kell.

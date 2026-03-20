@@ -1,0 +1,9 @@
+Használható minta link a repo létrehozása után:
+
+https://app.netlify.com/start/deploy?repository=https://github.com/SAJAT_FELHASZNALONEV/SAJAT_REPO#OPENAI_API_KEY=&OPENAI_MODEL=gpt-4o-mini
+
+Mit kell cserélni benne:
+- SAJAT_FELHASZNALONEV
+- SAJAT_REPO
+
+Ez a link gyorsíthatja a Netlify indítást, és rögtön bekérheti a szükséges environment változókat is.

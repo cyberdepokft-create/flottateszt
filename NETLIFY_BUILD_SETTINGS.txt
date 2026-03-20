@@ -1,0 +1,8 @@
+Production branch: main
+Base directory: (hagyd üresen)
+Build command: (hagyd üresen)
+Publish directory: .
+Functions directory: netlify/functions
+Node version: 20
+Environment variable: OPENAI_API_KEY=sk-...
+Optional environment variable: OPENAI_MODEL=gpt-4o-mini

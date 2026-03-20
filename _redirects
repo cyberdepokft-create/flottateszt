@@ -1,0 +1,3 @@
+/api/fleet /.netlify/functions/fleet 200
+/api/chat /.netlify/functions/ai-chat 200
+/api/health /.netlify/functions/health 200

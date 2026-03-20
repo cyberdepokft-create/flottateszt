@@ -1,0 +1,22 @@
+Netlify bekötés pontosan
+
+1. A zipet csomagold ki.
+2. A kicsomagolt fájlokat töltsd fel egy GitHub repository gyökerébe.
+3. A branch neve legyen: main
+4. Netlify -> Add new project -> Import an existing project
+5. Válaszd ki a GitHubot.
+6. Válaszd ki a repositoryt.
+7. Build settings:
+   - Branch to deploy: main
+   - Build command: hagyd üresen
+   - Publish directory: .
+8. A functions útvonalat a netlify.toml már tartalmazza: netlify/functions
+9. Deployold a projektet.
+10. Ezután állítsd be az OPENAI_API_KEY és OPENAI_MODEL változókat.
+11. Indíts új deployt.
+
+Ne így telepítsd:
+- ne csak a kész HTML-t húzd be drag-and-drop módban
+- ne GitHub Pages-re tedd
+
+Mert ezek nem indítják el a Netlify Functions backendet.

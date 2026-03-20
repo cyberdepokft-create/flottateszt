@@ -1,0 +1,8 @@
+Ajánlott Build Settings
+
+Production branch: main
+Build command: [üres]
+Publish directory: .
+Functions directory: netlify/functions
+Node version: 20
+Model: gpt-4o-mini
